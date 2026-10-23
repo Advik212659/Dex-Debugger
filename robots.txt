@@ -1,10 +1,4 @@
 User-agent: *
 Allow: /
 
-Disallow: /debug
-Disallow: /debug/
-Disallow: /*.env
-Disallow: /*.pyc
-Disallow: /*/__pycache__/
-
-Sitemap: https://dex-debugger.com/sitemap.xml
+Sitemap: https://dex-debugger.onrender.com/sitemap.xml
